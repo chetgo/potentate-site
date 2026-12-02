@@ -19,7 +19,7 @@
   .hero .phones { display: flex; justify-content: center; gap: 0; position: relative; }
   .hero .phones .phone:last-child { margin-left: -56px; margin-top: 56px; }
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 32px; }
-  .steps .n { font: 500 20px/1.15 var(--serif); color: var(--muted); }
+  .steps .n { font: 500 20px/1.15 var(--serif); color: var(--accent-text); }
   .steps p { margin: 6px 0 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
   .pair .card { min-height: 330px; display: flex; flex-direction: column; }
@@ -91,7 +91,7 @@
         </div>
       </div>
       <div class="phones" aria-hidden="true">
-        <div class="phone"><img src="img/dark-06-card-back-hint.png" alt=""></div>
+        <div class="phone"><img src="img/card-back-dark.png" alt=""></div>
         <div class="phone"><img src="img/light-03-verses-often-misused.png" alt=""></div>
       </div>
     </div>
@@ -106,6 +106,7 @@
         <div><div class="n">2</div><h3 class="h3">Turn the card</h3><p>See the verse, then rate how well you knew it: Again, Hard, Good or Easy.</p></div>
         <div><div class="n">3</div><h3 class="h3">See it again later</h3><p>Verses you know come back less often. Ones you find hard come back sooner.</p></div>
       </div>
+      <p class="lede" style="margin-top:28px;max-width:620px">Want to pass one on? Tap the share icon on a card to turn that verse into a picture. Your streak and progress can be shared too.</p>
     </div>
   </section>
 
@@ -121,7 +122,7 @@
           <p class="hint">Say it from memory, then tap the card.</p>
         </div>
         <div class="card">
-          <div style="display:flex;justify-content:space-between;align-items:center"><span class="label red" style="color:var(--accent-text)">Philippians 4:13</span><span class="label">ESV</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center"><span class="label red" style="color:var(--accent-text)">Philippians 4:13</span><span style="display:flex;align-items:center;gap:14px"><span class="label">ESV</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Share"><path d="M12 15V3M8 7l4-4 4 4M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg></span></div>
           <p class="verse" style="margin:22px 0">I can do all things through him who strengthens me.</p>
           <div class="ctxbar">Context <span>5 notes ↑</span></div>
         </div>
@@ -155,8 +156,8 @@
       <p class="lede" style="text-align:center;margin:12px auto 0;max-width:560px">Plain grey, one red accent, and the verse set in a serif with room to breathe. Light and dark.</p>
       <div class="shots">
         <figure><div class="phone"><img src="img/light-03-verses-often-misused.png" alt="The Verses screen, filtered to Psalms"></div><figcaption>Search and filter every verse</figcaption></figure>
-        <figure><div class="phone"><img src="img/dark-06-card-back-hint.png" alt="A card turned over, showing the verse and rating buttons"></div><figcaption>Rate it, and it comes back in time</figcaption></figure>
-        <figure><div class="phone"><img src="img/light-05-card-back-largest-text.png" alt="A card turned over in light mode, at the largest text size"></div><figcaption>Light or dark, and it grows with your text size</figcaption></figure>
+        <figure><div class="phone"><img src="img/card-back-dark.png" alt="A card turned over, showing the verse, the share icon and rating buttons"></div><figcaption>Rate it, and it comes back in time</figcaption></figure>
+        <figure><div class="phone"><img src="img/share-verse.png" alt="The Share screen, offering a verse in four picture styles"></div><figcaption>Share a verse as a picture</figcaption></figure>
       </div>
     </div>
   </section>
