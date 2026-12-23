@@ -45,7 +45,7 @@ img { max-width: 100%; display: block; }
 .ref-deck { font: 500 38px/1.2 var(--serif); letter-spacing: -.01em; margin: 0; }
 .verse { font: 400 23px/1.5 var(--serif); text-wrap: pretty; margin: 0; }
 .context-body { font: 400 17px/1.6 var(--serif); margin: 0; }
-.rule { width: 44px; height: 3px; background: var(--accent); margin-top: 12px; border: 0; }
+.rule { width: 44px; height: 3px; background: var(--accent); margin: 12px 0 0; border: 0; }
 
 /* Buttons: every button is a pill, 44px minimum */
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: 0 28px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font: 600 16px/normal var(--sans); text-decoration: none; border: 0; cursor: pointer; }
